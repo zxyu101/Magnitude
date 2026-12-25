@@ -1,0 +1,26 @@
+{
+  "name": "whale",
+  "version": "2.0.0",
+  "description": "zidhuxd's cool idea",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20.0.0 <23.0.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "l",
+  "license": "ISC",
+  "dependencies": {
+    "@simplewebauthn/server": "^13.2.2",
+    "axios": "^1.22.0",
+    "body-parser": "^1.20.9",
+    "express": "^4.21.2",
+    "express-session": "^1.19.0",
+    "multer": "^2.5.0",
+    "node-telegram-bot-api": "^0.66.0",
+    "uuid": "^11.1.0",
+    "ws": "^8.23.1"
+  }
+}
